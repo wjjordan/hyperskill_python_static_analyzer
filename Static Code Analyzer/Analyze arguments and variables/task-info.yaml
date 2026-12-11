@@ -1,0 +1,24 @@
+type: edu
+files:
+  - name: analyzer/code_analyzer.py
+    visible: true
+    learner_created: false
+  - name: test/this_stage/test_3.py
+    learner_created: false
+  - name: test/this_stage/test_4.py
+    learner_created: false
+  - name: test/this_stage/test_5.py
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/test_1.py
+    learner_created: false
+  - name: test/test_2.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/112/stages/613/implement#comment
+status: Unchecked
+record: -1
