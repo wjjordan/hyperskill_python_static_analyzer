@@ -4,17 +4,17 @@ files:
     visible: true
     learner_created: false
   - name: test/__init__.py
-    learner_created: false
-  - name: test/multiple_long_lines.py
-    learner_created: false
-  - name: test/single_line_valid_example.py
-    learner_created: false
-  - name: test/single_long_line_example.py
+    visible: true
     learner_created: false
   - name: test/tests.py
+    visible: true
     learner_created: false
   - name: tests.py
+    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/112/stages/609/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 21 Dec 2026 21:09:06 UTC"
 record: -1

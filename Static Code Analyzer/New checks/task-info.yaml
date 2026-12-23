@@ -4,25 +4,38 @@ files:
     visible: true
     learner_created: false
   - name: test/__init__.py
+    visible: true
     learner_created: false
   - name: test/test_0.py
+    visible: true
     learner_created: false
   - name: test/test_1.py
+    visible: true
     learner_created: false
   - name: test/test_2.py
+    visible: true
     learner_created: false
   - name: test/test_3.py
+    visible: true
     learner_created: false
   - name: test/test_4.py
+    visible: true
     learner_created: false
   - name: test/test_5.py
+    visible: true
     learner_created: false
   - name: test/test_6.py
+    visible: true
     learner_created: false
   - name: test/tests.py
+    visible: true
     learner_created: false
   - name: tests.py
+    visible: true
     learner_created: false
 feedback_link: https://hyperskill.org/projects/112/stages/610/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 22 Dec 2026 03:51:15 UTC"
 record: -1

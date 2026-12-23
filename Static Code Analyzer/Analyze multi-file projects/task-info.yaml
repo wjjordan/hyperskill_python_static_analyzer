@@ -34,5 +34,8 @@ files:
   - name: tests.py
     learner_created: false
 feedback_link: https://hyperskill.org/projects/112/stages/611/implement#comment
-status: Unchecked
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 22 Dec 2026 21:58:19 UTC"
 record: -1
